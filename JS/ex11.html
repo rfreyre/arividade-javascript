@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impar ou Par</title>
+</head>
+<body>
+    <h1> Calculadora de impar ou par</h1>
+    <script>
+        let n1 = Number(prompt(" Digite um numero: "))
+            
+            switch(true){
+            case n1 % 2 === 0:
+            alert (" o numero " + n1 + " é par ")
+            break;
+
+            case n1 % 2 !== 0: // !==: significa que um numero é diferente do outro e a % significa pegar o resto da divisão
+            alert (" o numero " + n1 + " é impar ")
+            break;
+
+            }
+
+    </script>
+</body>
+</html>
